@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigChange × Essex Skips & Recycling — Commercial Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bc-dark:#1a1f36;--bc-blue:#0066FF;--bc-blue-light:#3d8bfd;
+  --bc-cyan:#00C2CB;--bc-green:#00C853;--bc-white:#fff;
+  --bc-gray-50:#f7f8fc;--bc-gray-100:#eef0f6;--bc-gray-200:#d8dce8;
+  --bc-gray-400:#9298b0;--bc-gray-600:#5c6180;--bc-gray-800:#2d3250;
+  --bc-radius:16px;--bc-shadow:0 4px 24px rgba(0,0,0,.06);--bc-shadow-lg:0 12px 48px rgba(0,0,0,.1)
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bc-gray-50);color:var(--bc-gray-800);line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.97);border-bottom:1px solid var(--bc-gray-100);transition:box-shadow .3s;will-change:box-shadow}
+.nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.06)}
+.nav-inner{max-width:1140px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo img{height:30px}
+.nav-links{display:flex;gap:14px}
+.nav-links a{font-size:12px;font-weight:600;color:var(--bc-gray-600);text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:var(--bc-blue)}
+.hero{position:relative;min-height:520px;background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 40%,#0a2e5c 100%);display:flex;align-items:center;justify-content:center;padding:140px 32px 80px;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(0,194,203,.15) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(0,102,255,.12) 0%,transparent 50%)}
+.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:60px 60px}
+.hero-content{position:relative;z-index:2;max-width:820px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,203,.12);border:1px solid rgba(0,194,203,.25);border-radius:50px;padding:6px 18px;font-size:12px;font-weight:600;color:var(--bc-cyan);letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;animation:fadeInDown .6s ease-out}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--bc-cyan);animation:pulse-dot 2s infinite}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(34px,4.6vw,50px);font-weight:400;color:var(--bc-white);line-height:1.18;margin-bottom:20px;animation:fadeInUp .7s ease-out .1s both}
+.hero h1 span{background:linear-gradient(135deg,var(--bc-cyan),var(--bc-blue-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:17px;color:rgba(255,255,255,.6);max-width:660px;margin:0 auto 36px;animation:fadeInUp .7s ease-out .25s both}
+.hero-stat-row{display:flex;justify-content:center;gap:48px;animation:fadeInUp .7s ease-out .4s both;flex-wrap:wrap}
+.hero-stat .num{font-size:30px;font-weight:800;color:var(--bc-white)}
+.hero-stat .num em{font-style:normal;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-stat .lbl{font-size:11px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.08em;margin-top:4px;text-align:center}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.section{max-width:1140px;margin:0 auto;padding:56px 32px}
+.section-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}
+.section-tag::before{content:'';width:20px;height:2px;background:linear-gradient(90deg,var(--bc-blue),var(--bc-cyan));border-radius:2px}
+.section h2{font-family:'DM Serif Display',serif;font-size:clamp(26px,3.2vw,38px);font-weight:400;color:var(--bc-dark);line-height:1.25;margin-bottom:16px}
+.section .subtitle{font-size:16px;color:var(--bc-gray-600);max-width:700px;margin-bottom:48px}
+.exec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.exec-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:28px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.exec-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}
+.exec-card h3{font-size:15px;font-weight:700;color:var(--bc-dark);margin-bottom:8px}
+.exec-card p{font-size:13px;color:var(--bc-gray-600);line-height:1.6;flex:1}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.case-card{background:var(--bc-white);border-radius:var(--bc-radius);overflow:hidden;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.case-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}
+.case-body{padding:24px;flex:1}
+.case-body h4{font-size:16px;font-weight:700;color:var(--bc-dark);margin-bottom:6px}
+.case-body .case-sector{font-size:11px;font-weight:600;color:var(--bc-blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.case-body p{font-size:13px;color:var(--bc-gray-600);line-height:1.6}
+.case-stats{display:flex;gap:10px;padding:0 24px 20px;flex-wrap:wrap}
+.case-stat{background:var(--bc-gray-50);border-radius:8px;padding:8px 12px;text-align:center;flex:1;min-width:80px}
+.case-stat .v{font-size:16px;font-weight:800;color:var(--bc-blue)}
+.case-stat .l{font-size:9.5px;color:var(--bc-gray-400);text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
+.contact-section{background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:48px;display:flex;align-items:center;gap:40px;color:#fff}
+.contact-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;flex-shrink:0}
+.contact-info h3{font-size:22px;font-weight:700;margin-bottom:4px}
+.contact-role{font-size:14px;color:var(--bc-cyan);font-weight:600;margin-bottom:12px}
+.contact-details{display:flex;gap:24px;flex-wrap:wrap}
+.contact-details a{color:rgba(255,255,255,.8);text-decoration:none}
+.ftab{padding:10px 18px;border-radius:8px;border:1px solid var(--bc-gray-200);background:var(--bc-white);font-size:13px;font-weight:600;color:var(--bc-gray-600);cursor:pointer;transition:all .2s}
+.ftab:hover{border-color:var(--bc-blue);color:var(--bc-blue)}
+.ftab.active{background:var(--bc-blue);color:#fff;border-color:var(--bc-blue)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease-out,transform .7s ease-out}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.footer{text-align:center;padding:40px 32px;font-size:12px;color:var(--bc-gray-400)}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hero{padding:120px 24px 60px}
+  .section{padding:40px 20px}
+  .exec-grid{grid-template-columns:1fr}
+  .contact-section{flex-direction:column;text-align:center;padding:36px 24px}
+  .contact-details{justify-content:center}
+}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" loading="lazy" decoding="async"/></div>
+    <div class="nav-links">
+      <a href="#summary">Summary</a>
+      <a href="#value">What Changes</a>
+      <a href="#features">Features</a>
+      <a href="#compliance">Compliance</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Next Steps</a>
+    </div>
+  </div>
+</nav>
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Proposal for Essex Skips &amp; Recycling</div>
+    <h1>Essex Skips &amp; Recycling — <span>compliant for 1st October, without changing how the boss works</span></h1>
+    <p>Right now it's paper and an Excel spreadsheet. What you actually asked for was simple: get compliant with the Environment Agency, don't get fined, don't overcomplicate it. That's exactly what this is — not a system that changes how you run the yard, just the bit that makes sure every skip is properly recorded.</p>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num"><em>1 Oct</em></div><div class="lbl">Your compliance deadline</div></div>
+      <div class="hero-stat"><div class="num"><em>£228</em></div><div class="lbl">All-in, per month — 3 drivers + 1 office login</div></div>
+      <div class="hero-stat"><div class="num"><em>£0</em></div><div class="lbl">Upfront cost — free vehicle tracking installation</div></div>
+    </div>
+  </div>
+</header>
+<!-- EXEC SUMMARY -->
+<section class="section" id="summary">
+  <div class="reveal">
+    <div class="section-tag">Executive Summary</div>
+    <h2>"That's one of the much more sensible quotes, and the system doesn't look too complicated."</h2>
+    <p class="subtitle">You've seen prices from £1 a skip to £1,500 a month, and systems ranging from basic to bloated. What you actually need before anything else is proof, on every skip, that you're compliant with the Environment Agency — without your boss having to change how he works today. Everything below is built around that, first.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📋</div>
+      <h3>Digital waste transfer notes, done as the job happens</h3>
+      <p>Duty of care, Section B and Section D, quantities — captured on the device as the collection happens, not written on paper and typed into Excel later. This is the exact record the Environment Agency wants to see.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🗓️</div>
+      <h3>Ready for 1st October, and ready for whenever DEFRA actually switches the portal on</h3>
+      <p>DEFRA's own portal isn't live yet — you said it yourself, they keep "kicking it down the road." BigChange already exports in the format DEFRA needs, so the day the portal does go live, you're not scrambling. You're already compliant, and it's just a case of switching on the direct upload.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">✅</div>
+      <h3>On the Environment Agency's own list — not a cold call</h3>
+      <p>You found BigChange through the official list on the Environment Agency's website, and that's no accident. We already work with names like Reinis Group, Hudson Waste, and water companies including Severn Trent, Thames Water and Yorkshire Water.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🧾</div>
+      <h3>£228 a month, full access — no per-skip fee</h3>
+      <p>Other quotes you've seen have ranged from £1 a skip up to £1,500 a month. £228 a month covers your 3 drivers and your 1 office login, with full access to the system — not a stripped-down version.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🚛</div>
+      <h3>Vehicle tracking included with every field licence — MOT and service dates handled automatically</h3>
+      <p>Hardwired vehicle tracking comes free with each field licence, installation included. MOT expiry, road tax, service dates and defects all tracked with alerts — one less thing for your boss to keep in his head.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📅</div>
+      <h3>Scheduling that stops you double-booking a driver</h3>
+      <p>Drive-time chevrons using real-time Google traffic data warn you if two jobs are booked too close together to physically make — useful running 300 to 400 skips a month across just 3 drivers.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📱</div>
+      <h3>Simple enough that your boss won't push back</h3>
+      <p>You were clear on the call: you just want this simple to start with. The app reflects that — start job, select waste type and quantity, get it signed, done. Nothing anyone needs training to pick up.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🗒️</div>
+      <h3>Notes drivers actually leave for each other</h3>
+      <p>"Watch that drain" style notes attached to the job, visible to whichever driver goes there next — not lost in someone's head or on a scrap of paper on the dashboard.</p>
+    </div>
+  </div>
+</section>
+<!-- VALUE GRID -->
+<section class="section" id="value">
+  <div class="reveal">
+    <div class="section-tag">What Changes</div>
+    <h2>The yard and the road — before and after</h2>
+    <p class="subtitle">Here's what changes once paper and the spreadsheet are gone, without changing how the jobs themselves get done.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📝</div>
+      <h3>Captured once, not written up twice</h3>
+      <p>Right now, information probably gets written down at the yard and then entered into Excel afterwards. Every collection and disposal gets logged on the device, in real time, by the person actually doing the job.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">⚖️</div>
+      <h3>Weighbridge photo evidence on every disposal</h3>
+      <p>Weighbridge ticket number and quantity received, photographed against every disposal job — proper photographic evidence of what went where, not just a number written on a slip.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">✍️</div>
+      <h3>Two signatures, not zero</h3>
+      <p>The collection gets signed off, and the disposal gets signed off separately by the site operative. Both are compliance records. Both happen automatically as part of doing the job, not as an extra step.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🕓</div>
+      <h3>Real-time job status, yard to road</h3>
+      <p>See live whether a skip's been collected, is in transit, or has been disposed of — without ringing the driver to ask, and without waiting until they're back in the yard.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📶</div>
+      <h3>Works offline, syncs when it's back in signal</h3>
+      <p>Useful heading to sites or disposal facilities with patchy signal — nothing gets lost, it just uploads the moment the device is back online.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🔍</div>
+      <h3>No more "did that skip actually get emptied?"</h3>
+      <p>A full job history against every site means a customer query gets answered in seconds — not by digging through a stack of paper or scrolling back through a spreadsheet.</p>
+    </div>
+  </div>
+</section>
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="reveal">
+    <div class="section-tag">What We Covered</div>
+    <h2>Features — click to explore</h2>
+  </div>
+  <div class="reveal">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;">
+      <button class="ftab active" onclick="showTab('tab-crm',this)">🏢 CRM &amp; Sites</button>
+      <button class="ftab" onclick="showTab('tab-scheduling',this)">📅 Scheduling</button>
+      <button class="ftab" onclick="showTab('tab-app',this)">📱 Driver App</button>
+      <button class="ftab" onclick="showTab('tab-compliance2',this)">📋 Waste Compliance</button>
+      <button class="ftab" onclick="showTab('tab-fleet',this)">🚐 Fleet &amp; Vehicle Tracking</button>
+    </div>
+    <div id="tab-crm" class="tab-panel" style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">CRM — customers, sites, full history</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Every customer and site in one folder, with full job history — driver, vehicle, job type, all searchable in seconds</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Satnav built into the app can geofence a site — direct the driver to exactly the right spot to park or collect from, no more back-and-forth calls about access</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Quotes and invoices tracked through the same system — amounts, statuses, full financial history against every customer</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Internal notes against a site — a driver can flag "watch that drain," and every other driver who goes there sees it. Tag someone in the office to say "please call this customer back"</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Every job has its own unique, easy-to-find status — so nothing gets lost between "booked" and "done"</span></div>
+      </div>
+    </div>
+    <div id="tab-scheduling" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Scheduling — 3 drivers, one dashboard</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Each driver gets their own swim lane — working hours shown in white, non-working hours greyed out, jobs visible at a glance</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Live colour-coded job status — in transit, completed, or an issue (no access, for example) — visible without a phone call</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Drive-time chevrons using real-time Google traffic data — if two jobs are booked too close together to realistically make, you'll see a warning when you try to book it in</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">ETA alerts to customers when a driver's on the way for a collection — fewer "where's my skip" calls into the office</span></div>
+      </div>
+    </div>
+    <div id="tab-app" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Driver App — built to be simple, not clever</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">iOS and Android, works on drivers' own phones or hardware you provide — and it works offline, so patchy signal on a disposal site isn't a problem</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Collection flow: start the job, satnav to site, select waste type and quantity, get a signature, done</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Disposal flow: pass the tablet to the disposal operative, weighbridge ticket number, quantity received, disposal signature, weighbridge photo, finished</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">All photos are time, date and location stamped, and drivers can draw on them to highlight anything specific</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Designed to not be complicated — big buttons, a short flow, nothing that needs a training day to pick up</span></div>
+      </div>
+    </div>
+    <div id="tab-compliance2" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Waste Compliance — the reason you're looking at this in the first place</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Digital waste transfer notes built into every job — quantities, duty of care, Section B and Section D, filled out as standard</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Consignment notes are also available if you ever take on specialist or hazardous waste — not needed for your non-hazardous skip waste today, but there if the business changes</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">An export and import already built to DEFRA's required format — so when their own portal finally goes live, it's a direct upload, not a scramble</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">A complete, timestamped audit trail on every job — exactly what the Environment Agency wants to see if they ever come asking</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Records completed and stored the moment the job happens — no re-keying from paper, no gap between what happened and what's on file</span></div>
+      </div>
+    </div>
+    <div id="tab-fleet" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Fleet &amp; vehicle tracking — free, hardwired, no extra cost</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Hardwired vehicle tracking included free with every field licence, with free installation — no separate charge per vehicle</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">MOT expiry, road tax and service dates tracked with automatic alerts, so nothing lapses without warning</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Defect tracking and driver-completed vehicle checks, logged against each vehicle with a full history of who checked what</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Driver records — photos, hourly rates, skills — all in one place, alongside driver behaviour alerts for things like harsh braking or idling</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- COMPLIANCE / FOR LATER BAND -->
+<section class="section" id="compliance">
+  <div class="reveal" style="background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:40px;color:#fff;display:flex;align-items:center;gap:32px;flex-wrap:wrap;">
+    <div style="font-size:40px;flex-shrink:0;">⚡</div>
+    <div style="flex:1;min-width:260px;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-cyan);margin-bottom:8px;">For When You're Ready — Not Needed Today</div>
+      <h3 style="font-size:20px;font-weight:700;margin-bottom:10px;">BigChange Lightning is already included in your licence, at no extra cost</h3>
+      <p style="font-size:14px;color:rgba(255,255,255,.65);line-height:1.6;max-width:640px;">You were clear you just want this simple to start with, and that's exactly right — get compliant first. But when you or your boss are ready to do more, Just Ask (BigChange's plain-English reporting tool) is already sitting there, ready to answer questions like "which customers are overdue on invoices" or "how many skips did we do last month" — no extra cost, no extra sign-up, just there when you want it.</p>
+    </div>
+    <a href="https://www.bigchange.com/lightning" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:var(--bc-blue);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-size:13px;font-weight:700;white-space:nowrap;flex-shrink:0;">Learn more →</a>
+  </div>
+</section>
+<!-- CASE STUDIES -->
+<section class="section" id="cases">
+  <div class="reveal">
+    <div class="section-tag">Businesses Like Yours</div>
+    <h2>Waste and skip companies on BigChange</h2>
+    <p class="subtitle">Two SME waste operators who started in a very similar position — paper, a spreadsheet, and a small fleet — and what changed once they moved to BigChange.</p>
+  </div>
+  <div class="case-grid">
+    <a href="https://www.bigchange.com/success-stories/bigchange-supports-meteoric-business-growth-at-cornwall-waste-care" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:170px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66696b34f0c542911ea76b93_65aec0a5b3194d5d66a579f9_65a024e26616bc5abc3f7bae_Cornwall_Waste_BigChange_15a_1200pix.avif" alt="Cornwall Waste Care" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;top:10px;right:10px;background:rgba(0,102,255,.9);color:#fff;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;">Read</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Waste &amp; Recycling · SME · Cornwall</div>
+        <h4>Cornwall Waste Care — from an Excel spreadsheet to 99% less admin</h4>
+        <p>A small waste and recycling collection business that, like you, ran on an Excel spreadsheet and local knowledge. Founder Charles Scully: "Before BigChange this task involved an excel spreadsheet, an intimate knowledge of Cornish villages and towns, and a pinch of trial and error. It also took on average a couple of hours a day, every day!"</p>
+      </div>
+      <div class="case-stats">
+        <div class="case-stat"><div class="v">700%</div><div class="l">Client growth</div></div>
+        <div class="case-stat"><div class="v">99%</div><div class="l">Less admin</div></div>
+        <div class="case-stat"><div class="v">900%</div><div class="l">More collections</div></div>
+      </div>
+    </a>
+    <a href="https://www.bigchange.com/success-stories/clearance-clean-up-eliminate-rubbish-removals-with-bigchange-tech" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:170px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66fffeea3ddaa6d2d84da02d_65aec0970267c6b4a4a5dc9b_65a1599e25df3d61a6e93ecc_Clearance-Cleanup_Montage-1-scaled.webp" alt="Clearance & Clean Up" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;top:10px;right:10px;background:rgba(0,102,255,.9);color:#fff;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;">Read</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Waste Management · SME · Yorkshire</div>
+        <h4>Clearance &amp; Clean Up — Yorkshire's largest rubbish removal company</h4>
+        <p>Founded by an ex-Royal Navy supervisor and grown by over 1,000% since adopting BigChange. Managing Director Tom Pickering: "BigChange allows us to offer an unmatched level of service whilst ensuring waste is dealt with quickly, legally and ethically" — including managing their Waste Transfer Notices directly through the system.</p>
+      </div>
+      <div class="case-stats">
+        <div class="case-stat"><div class="v">1,000%+</div><div class="l">Business growth</div></div>
+        <div class="case-stat"><div class="v">★★★★★</div><div class="l">Most 5-star reviews in sector</div></div>
+      </div>
+    </a>
+  </div>
+</section>
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="reveal">
+    <div class="section-tag">Your Quote</div>
+    <h2>What it looks like for Essex Skips &amp; Recycling</h2>
+    <p class="subtitle">Based on the numbers discussed on the call — 3 drivers, 1 office login, full access to the system.</p>
+  </div>
+  <div style="max-width:520px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:2px solid var(--bc-blue);box-shadow:var(--bc-shadow-lg);overflow:hidden;display:flex;flex-direction:column;">
+      <div style="padding:18px 26px;background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);">
+        <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-cyan);">Essex Skips &amp; Recycling</div>
+        <div style="font-size:13px;font-weight:600;color:#fff;margin-top:2px;">Full access, one simple monthly cost</div>
+      </div>
+      <div style="padding:16px 26px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div><div style="font-size:14px;font-weight:600;color:var(--bc-dark);">3 × field licences (drivers)</div><div style="font-size:11px;color:var(--bc-gray-400);">Job Watch app · waste transfer notes · vehicle checks · hardwired vehicle tracking included with every field licence</div></div>
+      </div>
+      <div style="padding:16px 26px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div><div style="font-size:14px;font-weight:600;color:var(--bc-dark);">1 × office licence</div><div style="font-size:11px;color:var(--bc-gray-400);">CRM · scheduling · quotes &amp; invoicing · full office view</div></div>
+      </div>
+      <div style="padding:16px 26px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div><div style="font-size:14px;font-weight:600;color:var(--bc-dark);">Smart Start implementation</div><div style="font-size:11px;color:var(--bc-gray-400);">Onboarding &amp; setup, 24/7 UK-based support, and a dedicated Account Manager — getting you live and compliant for 1st October</div></div>
+        <div style="text-align:right;"><div style="font-size:13px;font-weight:700;color:var(--bc-blue);">£28/month</div></div>
+      </div>
+      <div style="padding:12px 26px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12.5px;color:var(--bc-gray-600);">Vehicle tracking — included with every field licence</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">FREE</span>
+      </div>
+      <div style="padding:12px 26px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12.5px;color:var(--bc-gray-600);">Installation</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">FREE</span>
+      </div>
+      <div style="padding:12px 26px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12.5px;color:var(--bc-gray-600);">Full access to the system — no stripped-down tier</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">Included</span>
+      </div>
+      <div style="padding:12px 26px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12.5px;color:var(--bc-gray-600);">Upfront cost</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">£0</span>
+      </div>
+      <div style="padding:24px 26px;text-align:center;background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);">
+        <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;">Total (exc. VAT)</div>
+        <div><span style="font-family:'DM Serif Display',serif;font-size:44px;color:#fff;line-height:1;">£228</span><span style="font-size:14px;color:rgba(255,255,255,.5);margin-left:6px;">/month</span></div>
+        <div style="font-size:12px;color:rgba(255,255,255,.4);margin-top:10px;">3 field + 1 office licence, plus £28/month Smart Start implementation. Includes full system access and free hardwired vehicle tracking with every field licence</div>
+      </div>
+      <div style="padding:16px 26px;background:rgba(255,165,0,.05);border-top:1px solid rgba(255,165,0,.15);">
+        <div style="font-size:12px;color:#b45309;line-height:1.6;">📄 Formal written quote and case studies are being emailed over today. Onboarding takes a bit of lead time to get right — the sooner this is signed off, the more breathing room you've got before 1st October.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- NEXT STEPS -->
+<section class="section" id="contact">
+  <div class="reveal">
+    <div class="section-tag">Next Steps</div>
+    <h2>Let's get this signed off this week — 1st October isn't moving</h2>
+    <p class="subtitle">A formal quote and a couple of relevant case studies are on their way over by email today. Please get this in front of your boss as soon as you can — with a fixed deadline and onboarding time needed on top, this isn't one to leave until the last week of September.</p>
+  </div>
+  <div style="max-width:720px;margin-bottom:40px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:36px;border:2px solid var(--bc-blue);box-shadow:var(--bc-shadow-lg);position:relative;overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--bc-blue),var(--bc-cyan));border-radius:4px 0 0 4px;"></div>
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+        <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">📞</div>
+        <div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-blue);">Next Step</div>
+          <h3 style="font-size:19px;font-weight:700;color:var(--bc-dark);margin-top:2px;">Aim to decide this week — 25th is the latest, not the target</h3>
+        </div>
+      </div>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.7;">A 15-minute catch-up is booked in for 4:00pm on the 25th as the latest point to speak — but please don't wait for it. Have the conversation with your boss in the next day or two, and if you're ready to move, get in touch straight away and we'll get onboarding started immediately. Every week we wait is a week less to get you live, tested and compliant before 1st October.</p>
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="mailto:matthew.fryer@bigchange.com?subject=Essex Skips %26 Recycling — Proposal Follow-Up" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--bc-blue),#0050cc);color:#fff;text-decoration:none;padding:14px 24px;border-radius:10px;font-size:14px;font-weight:700;box-shadow:0 4px 16px rgba(0,102,255,.25);">📧 Email Matthew</a>
+        <a href="tel:+447951081056" style="display:inline-flex;align-items:center;gap:10px;background:var(--bc-white);border:2px solid var(--bc-blue);color:var(--bc-blue);text-decoration:none;padding:14px 24px;border-radius:10px;font-size:14px;font-weight:700;">📞 07951 081 056</a>
+      </div>
+    </div>
+  </div>
+  <div class="contact-section reveal">
+    <div class="contact-avatar">MF</div>
+    <div class="contact-info">
+      <h3>Matthew Fryer</h3>
+      <div class="contact-role">Account Executive — BigChange</div>
+      <div class="contact-details">
+        <span>📧 <a href="mailto:matthew.fryer@bigchange.com">matthew.fryer@bigchange.com</a></span>
+        <span>📞 <a href="tel:+447951081056">07951 081 056</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="footer">
+  <img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" loading="lazy" decoding="async" style="height:24px;opacity:.4;margin-bottom:12px;"/><br>
+  This proposal was prepared exclusively for Essex Skips &amp; Recycling. Confidential.
+</div>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script>
+function showTab(id,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.style.display='none');document.getElementById(id).style.display='block';document.querySelectorAll('.ftab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');}
+const observer=new IntersectionObserver(e=>{e.forEach((e,i)=>{e.isIntersecting&&(setTimeout(()=>e.target.classList.add('visible'),i*80),observer.unobserve(e.target))})},{threshold:.05});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+let navScrollTicking=false;
+window.addEventListener('scroll',()=>{
+  if(!navScrollTicking){
+    requestAnimationFrame(()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>20);navScrollTicking=false;});
+    navScrollTicking=true;
+  }
+},{passive:true});
+</script>
+</body>
+</html>
